@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrollytelling Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="viewport">
+        <video id="scroll-video" playsinline muted preload="auto">
+            <source src="assets/latinha_explodindo.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+
+        <div class="overlay left-cta">
+            <span class="cta-text">SCROLL DOWN ↓</span>
+        </div>
+
+        <div class="overlay right-cta">
+            <span class="cta-text">SCROLL DOWN ↓</span>
+        </div>
+    </div>
+
+    <!-- Script carregado no final para garantir que o DOM exista -->
+    <script src="script.js"></script>
+</body>
+</html>
